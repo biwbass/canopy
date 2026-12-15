@@ -1,11 +1,17 @@
+import { Routes, Route } from 'react-router-dom'
+import NavBar from './components/NavBar'
+import Home from './pages/Home'
+import About from './pages/About'
 import './App.css'
 
 function App() {
   return (
     <>
-      <div>
-        <h1>Hi my name is Jordan Thomas</h1>
-      </div>
+      <NavBar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
     </>
   )
 }
